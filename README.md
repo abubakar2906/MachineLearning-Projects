@@ -44,7 +44,7 @@ cd MachineLearning-Projects
 Install dependencies:
 
 ```bash
-pip install jupyter numpy pandas matplotlib scikit-learn
+pip install jupyter numpy pandas matplotlib seaborn scikit-learn xgboost
 ```
 
 ### Run Notebooks
@@ -61,10 +61,15 @@ Then open any notebook in the repository.
 
 ```text
 MachineLearning-Projects/
-├── notebooks/
-├── data/
+├── Diabetes pred/          # Diabetes prediction (SVM classifier)
+├── Gold pred/              # Gold price prediction (Random Forest regressor)
+├── House pred/             # House price prediction (XGBoost regressor)
+├── Movie Recommendation/   # Content-based movie recommendation system
+├── IMAGED/                 # Screenshots referenced in project outputs
 ├── README.md
 ```
+
+Each project folder contains its notebook alongside the CSV dataset it reads from.
 
 ## Goals
 
